@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Darlene De Leon · Computer Science</title>
+<meta name="claude:search" content="A pixel-art styled personal developer portfolio in purple and black with an 8-bit arcade look. Shows a computer science student's featured web projects, skills, leadership, education and awards, and a contact section. Similar to a retro game menu or arcade-style resume site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Darlene Joy De Leon</b>
+  <div><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#community">Community</a><a href="#awards">Awards</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap grid">
+  <div>
+    <h1>Hi, I’m Darlene Joy De Leon<span class="cursor"></span></h1>
+    <p class="sub">Computer Science student building web apps with Laravel, React, and FastAPI.</p>
+    <p>I lead small dev teams, design databases, and turn plans into working software.</p>
+    <div class="badge"><i></i>Open to Frontend / Software Development OJT</div><br>
+    <a class="btn" href="#projects">View projects</a>
+    <a class="btn alt" href="Darlene-Joy-De-Leon-Resume.pdf" download="Darlene-Joy-De-Leon-Resume.pdf">Download resume</a>
+    <a class="btn alt" href="#contact">Contact me</a>
+  </div>
+  <div id="sprite" aria-hidden="true"></div>
+</div></header>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>About me</h2>
+  <div class="box">
+    <p>I’m a graduating Computer Science student at Pampanga State University (President’s Lister, GWA 1.21) who enjoys building web applications from planning to deployment. I work across the stack: React and Blade for the interface, Laravel and FastAPI for the backend, and PostgreSQL or MySQL for data.</p>
+    <p>I’ve led teams of 6+ people, served as the main contact for a real client, and built a complaints management system for government agencies as my thesis. Outside of coding, I teach programming and robotics to kids as a DEVCON volunteer.</p>
+    <p>I’m looking for an OJT where I can contribute to software development work and learn from an experienced team.</p>
+    <span class="tag">BS Computer Science, 2027</span><span class="tag">Pampanga, Philippines</span> <!-- <span class="tag">Now: <span class="todo">[current project]</span></span> -->
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Featured projects</h2>
+
+  <article class="box card flag">
+    <h3>ProduCheck &amp; ICMDA</h3>
+    <div class="meta">Team lead, desktop app backend and database · Feb 2026 – Dec 2026 · Thesis</div>
+    <p>A two-part complaint reporting system for the FDA and PNP-CIDG: a browser extension for consumers and a desktop app for officers.</p>
+    <span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">SQLAlchemy</span><span class="tag">Alembic</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Electron</span>
+    <h4>The problem</h4>
+    <p>Consumers who find suspicious or unsafe products online have no simple way to report them, and agencies need a structured way to receive, verify, and track those complaints. ProduCheck and ICMDA connect both sides.</p>
+    <h4>What I built</h4>
+    <ul>
+      <li>Led the team across four modules: backend, frontend, browser extension, and NLP pipeline.</li>
+      <li>Designed the PostgreSQL database with SQLAlchemy models and Alembic migrations for complaints, verification requests, users, and audit logs.</li>
+      <li>Built FastAPI modules for the ICMDA complaint intake, verification workflows, and case management.</li>
+    </ul>
+    <h4>How it works</h4>
+    <div class="flow">Browser Extension → FastAPI + NLP → PostgreSQL → Officer Desktop App</div>
+    <!-- <details><summary>Challenges and lessons</summary><div>
+      <ul><li>Keeping API contracts consistent across four modules.</li><li>Designing audit logs so every action on a case is traceable.</li><li class="todo">[Add your own challenge]</li></ul>
+    </div></details> -->
+    <div class="shots">
+  <figure>
+    <a href="images/ss-11.jpg" target="_blank" rel="noopener"><img src="images/ss-11.jpg" alt="Unregistered product warning in the browser extension" loading="lazy"></a>
+    <figcaption>Extension flags an unregistered product</figcaption>
+  </figure>
+  <figure>
+    <a href="images/ss-29.jpg" target="_blank" rel="noopener"><img src="images/ss-29.jpg" alt="LEA-CIDG dashboard" loading="lazy"></a>
+    <figcaption>LEA-CIDG officer dashboard</figcaption>
+  </figure>
+  <figure>
+    <a href="images/ss-43.jpg" target="_blank" rel="noopener"><img src="images/ss-43.jpg" alt="Case closing with field operation update" loading="lazy"></a>
+    <figcaption>FDA officer dashboard</figcaption>
+  </figure>
+  <figure>
+    <a href="images/ss-46.jpg" target="_blank" rel="noopener"><img src="images/ss-46.jpg" alt="FDA verification form" loading="lazy"></a>
+    <figcaption>FDA verification workflow</figcaption>
+  </figure>
+    <figure>
+    <a href="images/ss-51.jpg" target="_blank" rel="noopener"><img src="images/ss-51.jpg" alt="Case closing with field operation update" loading="lazy"></a>
+    <figcaption>Verification Response </figcaption>
+  </figure>
+  <figure>
+    <a href="images/ss-32.jpg" target="_blank" rel="noopener"><img src="images/ss-32.jpg" alt="Case closing with field operation update" loading="lazy"></a>
+    <figcaption>Case management and closing</figcaption>
+  </figure>
+</div>
+
+    <a class="btn alt" href="https://github.com/code-deej/producheck" target="_blank" rel="noopener">GitHub</a><a class="btn alt" href="producheck-screenshots.html">System Screenshots</a>
+    <div class="warn">Screenshots use mock data only. No real complaints or personal information are shown.</div>
+  </article>
+
+  <article class="box card">
+    <h3>NAPMS Web Application</h3>
+    <div class="meta">Full-stack developer and client liaison · Mar 2026 · Client project</div>
+    <p>A role-based web application built for a real client, from requirements gathering through user acceptance testing.</p>
+    <span class="tag">Laravel</span><span class="tag">Blade</span><span class="tag">Tailwind CSS</span><span class="tag">MySQL</span><span class="tag">Spatie Permission</span>
+    <h4>The problem</h4>
+    <p>Notarial law offices still manage notarized documents and sales transactions through manual, paper-based records, which makes documents hard to store, locate, and verify, and leaves client data exposed to loss or unauthorized access. NAPMS (Notarial Archiving and Practice Management System) gives the office a secure, role-based platform to archive notarial documents, track sales, and monitor activity through audit trails.</p>
+    <h4>What I built</h4>
+    <ul>
+      <li>Served as the main client contact: gathered requirements, gave progress updates, and ran user acceptance testing (UAT).</li>
+      <li>Built frontend and backend modules of the notarial archiving feature.</li>
+      <li>Set up role-based access control with Spatie Laravel-Permission so each user type only sees what it should.</li>
+    </ul>
+  <div class="shots">
+    <figure>
+      <a href="images/napms-01.jpg" target="_blank" rel="noopener"><img src="images/napms-01.jpg" alt="NAPMS login page" loading="lazy"></a>
+      <figcaption>Login page</figcaption>
+    </figure>
+    <figure>
+      <a href="images/napms-02.jpg" target="_blank" rel="noopener"><img src="images/napms-02.jpg" alt="NAPMS module selection" loading="lazy"></a>
+      <figcaption>Module selection</figcaption>
+    </figure>
+    <figure>
+      <a href="images/napms-03.jpg" target="_blank" rel="noopener"><img src="images/napms-03.jpg" alt="NAPMS sales module" loading="lazy"></a>
+      <figcaption>Sales Module</figcaption>
+    </figure>
+    <figure>
+      <a href="images/napms-04.jpg" target="_blank" rel="noopener"><img src="images/napms-04.jpg" alt="NAPMS notarial archiving table" loading="lazy"></a>
+      <figcaption>Notarial Archiving</figcaption>
+    </figure>
+    <figure>
+      <a href="images/napms-05.jpg" target="_blank" rel="noopener"><img src="images/napms-05.jpg" alt="NAPMS add document form with AI auto-fill" loading="lazy"></a>
+      <figcaption>Add Document with AI Auto-Fill</figcaption>
+    </figure>
+    <figure>
+      <a href="images/napms-06.jpg" target="_blank" rel="noopener"><img src="images/napms-06.jpg" alt="NAPMS create new user form" loading="lazy"></a>
+      <figcaption>Admin: Create User</figcaption>
+    </figure>
+  </div>
+  <!-- <a class="btn alt" href="[github-link]">GitHub</a> --><a class="btn alt" href="napms-screenshots.html">System Screenshots</a>    
+  </article>
+
+  <article class="box card">
+    <h3>MLT Review Center Web Application</h3>
+    <div class="meta">Team lead and frontend developer · Jun 2026</div>
+    <p>A licensure exam review platform for Criminology students.</p>
+    <span class="tag">Laravel</span><span class="tag">Bootstrap</span><span class="tag">MySQL</span>
+    <ul>
+      <li>Led planning and task assignments for the team.</li>
+      <li>Built the homepage frontend with a responsive layout and simple navigation.</li>
+    </ul>
+    <div class="shots">
+      <figure>
+        <a href="images/mlt-home.jpg" target="_blank" rel="noopener"><img src="images/mlt-home.jpg" alt="MLT Review Center homepage" loading="lazy"></a>
+        <figcaption>Homepage</figcaption>
+      </figure>
+    </div>
+    <a class="btn" href="https://mltreviewcenter.com/" target="_blank" rel="noopener">Live System</a>
+  </article>
+
+  <article class="box card">
+    <h3>Pathrive Tech Career Web Platform</h3>
+    <div class="meta">Frontend developer · Dec 2025</div>
+    <p>A career platform with a resume generator where students create and export their resumes.</p>
+    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">Bootstrap</span>
+    <ul><li>Built the frontend of the resume generator: the form flow and the export feature.</li></ul>
+    <div class="shots">
+      <figure>
+        <a href="images/pathrive-01.jpg" target="_blank" rel="noopener"><img src="images/pathrive-01.jpg" alt="Pathrive Resume Builder landing page" loading="lazy"></a>
+        <figcaption>Resume Builder frontend</figcaption>
+      </figure>
+    </div>
+    <!-- <a class="btn alt" href="https://github.com/code-deej/YOUR-REPO-NAME" target="_blank" rel="noopener">GitHub</a> -->
+    <a class="btn alt" href="pathrive-screenshots.html">System Screenshots</a>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Technical skills</h2>
+  <div class="skills">
+    <div class="box"><h3>Languages</h3><span class="tag">Python</span><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+    <div class="box"><h3>Frontend</h3><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span><span class="tag">Bootstrap</span><span class="tag">Blade</span></div>
+    <div class="box"><h3>Backend</h3><span class="tag">FastAPI</span><span class="tag">Laravel</span><span class="tag">Spatie Permission</span><span class="tag">Electron</span></div>
+    <div class="box"><h3>Databases</h3><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">SQLAlchemy</span><span class="tag">Alembic</span></div>
+    <div class="box"><h3>Tools</h3><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Claude Code</span><span class="tag">Codex</span><span class="tag">Antigravity</span></div>
+    <div class="box"><h3>Other</h3><span class="tag">Google Workspace</span><span class="tag">MS Office</span><span class="tag">Canva</span></div>
+  </div>
+  <div class="box how"><p style="margin:0">I use AI coding tools like Claude Code and Codex to move features from planning to working code, and I review, test, and understand what they produce.</p></div>
+</section>
+
+<section id="community">
+  <h2>Leadership &amp; community</h2>
+  <div class="two">
+    <div class="box"><h3>Team leadership</h3><p style="margin-top:14px">Led teams of 6+ developers across thesis and course projects, covering task ownership, deliverable coordination, and progress tracking.</p></div>
+    <div class="box"><h3>DEVCON Kids Pampanga</h3><p style="margin-top:14px">Volunteer since 2026. I teach programming and robotics at code camps in Porac and Pasig City, and earned the Lead Learner Workshop Certificate (Feb 2026).</p></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="list">
+    <div class="box"><b>BS Computer Science</b> · Pampanga State University, Bacolor · 2023 – 2027 (expected)<br>President’s Lister, 2023–2026 · Cumulative GWA: 1.21<br><span style="color:var(--muted)">Data Structures &amp; Algorithms, Software Engineering, Database Systems, Web Development, Operating Systems</span></div>
+    <div class="box"><b>Senior High School, STEM</b> · Pampanga State University · 2021 – 2023<br>Graduated with Highest Honors</div>
+  </div>
+</section>
+
+<section id="awards">
+  <h2>Awards &amp; certifications</h2>
+  <div class="list">
+    <div class="box"><b>1st Runner Up, AI Image Content Creation</b><br>PSITE IRCITE 2026 · Feb 2026</div>
+    <div class="box"><b>RAITE 2026 Hackathon</b><br>Represented Pampanga State University in AI in Education · Oct 2026</div>
+    <div class="box"><b>AI Ready ASEAN Certificate</b><br>ASEAN Foundation / Google.org · May 2026 · 15 modules on generative AI, AI ethics, and data privacy</div>
+    <div class="box"><b>Lead Learner Workshop Certificate</b><br>DEVCON Kids · Feb 2026</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="box">
+    <p>I’m looking for a frontend web or software development OJT. Let’s talk!</p>
+    <a class="btn" href="mailto:darlenejoy.adl16@gmail.com">Email</a>
+    <p>Prefer to copy it? <b>darlenejoy.adl16@gmail.com</b></p>
+    <a class="btn alt" target="_blank" rel="noopener" href="https://github.com/code-deej">GitHub</a>
+    <a class="btn alt" target="_blank" rel="noopener" href="https://www.linkedin.com/in/darlenejoydl/">LinkedIn</a>
+    <a class="btn alt" target="_blank" rel="noopener" href="Darlene-Joy-De-Leon-Resume.pdf">Resume</a>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 DJ De Leon · Built with HTML and CSS</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
